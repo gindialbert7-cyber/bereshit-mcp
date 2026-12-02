@@ -1,0 +1,33 @@
+{
+  "description": "Remote MCP server for the free illustrated Bereshit Press Torah library: search and read Tanach, Mishnah, Talmud, halacha and mussar with English elucidation and illustrations. Open library only, with full attribution.",
+  "icons": [
+    {
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ],
+      "src": "https://bereshitpress.com/icon-192.png"
+    },
+    {
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "src": "https://bereshitpress.com/icon-512.png"
+    }
+  ],
+  "name": "com.bereshitpress/bereshit-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.bereshitpress.com/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/gindialbert7-cyber/bereshit-mcp"
+  },
+  "title": "Bereshit Press — free illustrated Torah library",
+  "version": "1.0.1",
+  "websiteUrl": "https://bereshitpress.com"
+}
