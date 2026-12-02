@@ -3,6 +3,7 @@
 Remote MCP server for [Bereshit Press](https://bereshitpress.com/), a free illustrated Torah library: Tanach, Mishnah, Talmud, halacha, mussar and more, with original English elucidation and labeled illustrations.
 
 - **Endpoint:** `https://mcp.bereshitpress.com/mcp`
+  
 - **Protocol:** MCP streamable HTTP — JSON-RPC 2.0 over POST, JSON responses, stateless. Protocol versions 2025-03-26 and 2024-11-05.
 - **Server name:** `bereshit-mcp` · **Registry name:** `com.bereshitpress/bereshit-mcp`
 
